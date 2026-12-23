@@ -1,0 +1,8 @@
+hyperopt==0.3.0
+lightgbm==4.7.0
+matplotlib==3.11.2
+numpy==2.5.5
+pandas==3.1.2
+scikit-learn==1.9.1
+scipy==1.18.1
+shap==0.54.1
